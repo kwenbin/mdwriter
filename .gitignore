@@ -1,0 +1,11 @@
+# build outputs
+mdwriter/app/build/
+mdwriter/build/
+mdwriter/.gradle/
+mdwriter/.idea/
+mdwriter/local.properties
+*.apk
+*.zip
+# unrelated old demos
+apkdemo/
+gradledemo/
